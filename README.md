@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/aiyourmom/turn-25-into-more/rank.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 [![reward](https://make.fun/badge/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e/aiyourmom/turn-25-into-more/reward.svg)](https://make.fun/bounty/u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e?utm_source=github&utm_medium=readme&utm_campaign=u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e)
 
-Spend $25 on window-cleaning supplies, wash 5 shop windows at $20 each by Friday and bank $100; if no shop bites, wash houses at $15 each instead.
+Spend $25 on flour, butter, eggs and boxes, bake 75 cookies Monday, sell them at $2 each at work by Friday and bank $150; if they don't move, sell 2 for $3.
 
 ## Run it
 
